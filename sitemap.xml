@@ -2,50 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/index.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/pt-vbnet-mars-2004/----topicos-de-execucao.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <loc>https://stahe.github.io/pt-vbnet-mars-2004/----os-threads-de-execucao.html</loc>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/pt-vbnet-mars-2004/acesso-a-base-de-dados.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <loc>https://stahe.github.io/pt-vbnet-mars-2004/acesso-as-bases-de-dados.html</loc>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/classes-estruturas-interfaces.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/pt-vbnet-mars-2004/classes-net-comumente-utilizadas.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <loc>https://stahe.github.io/pt-vbnet-mars-2004/classes-net-de-uso-comum.html</loc>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/continua.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
+    </url>
+    <url>
+         <loc>https://stahe.github.io/pt-vbnet-mars-2004/gestao-de-eventos.html</loc>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/interfaces-graficas-com-vbnet-e-vsnet.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/introducao.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/nocoes-basicas-da-linguagem-vbnet.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
-         <loc>https://stahe.github.io/pt-vbnet-mars-2004/programacao-tcpip.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <loc>https://stahe.github.io/pt-vbnet-mars-2004/programacao-tcp-ip.html</loc>
+         <lastmod>2026-06-26</lastmod>
     </url>
     <url>
          <loc>https://stahe.github.io/pt-vbnet-mars-2004/servicos-web.html</loc>
-         <lastmod>2026-05-08</lastmod>
-    </url>
-    <url>
-         <loc>https://stahe.github.io/pt-vbnet-mars-2004/tratamento-de-eventos.html</loc>
-         <lastmod>2026-05-08</lastmod>
+         <lastmod>2026-06-26</lastmod>
     </url>
 </urlset>

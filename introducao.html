@@ -57,6 +57,8 @@
     
       <link rel="stylesheet" href="stylesheets/focus.css">
     
+      <link rel="stylesheet" href="stylesheets/bidi.css">
+    
     <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
@@ -394,14 +396,14 @@
   
   
     <li class="md-nav__item">
-      <a href="classes-net-comumente-utilizadas.html" class="md-nav__link">
+      <a href="classes-net-de-uso-comum.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    4. Classes .NET comumente utilizadas
+    4. Classes .NET de uso comum
   
 
     
@@ -448,14 +450,14 @@
   
   
     <li class="md-nav__item">
-      <a href="tratamento-de-eventos.html" class="md-nav__link">
+      <a href="gestao-de-eventos.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    6. Tratamento de eventos
+    6. Gestão de eventos
   
 
     
@@ -475,14 +477,14 @@
   
   
     <li class="md-nav__item">
-      <a href="acesso-a-base-de-dados.html" class="md-nav__link">
+      <a href="acesso-as-bases-de-dados.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    7. Acesso à base de dados
+    7. Acesso às bases de dados
   
 
     
@@ -502,14 +504,14 @@
   
   
     <li class="md-nav__item">
-      <a href="----topicos-de-execucao.html" class="md-nav__link">
+      <a href="----os-threads-de-execucao.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    8.     Tópicos de execução
+    8.     Os threads de execução
   
 
     
@@ -529,14 +531,14 @@
   
   
     <li class="md-nav__item">
-      <a href="programacao-tcpip.html" class="md-nav__link">
+      <a href="programacao-tcp-ip.html" class="md-nav__link">
         
   
   
   <span class="md-ellipsis">
     
   
-    9. Programação TCP/IP
+    9. Programação TCP-IP
   
 
     
@@ -621,22 +623,22 @@
 
 
 <h1 id="1-introducao">1. <span style="color: #365f91">Introdução</span></h1>
-<p>O PDF deste documento está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDBR8YeT7R7Q7lg8WJH2010Af4AhGZy79CKuBACVaRelTM?e=CVystb">AQUI</a>|.</p>
-<p>O VB.NET é uma linguagem relativamente nova. Está disponível em versões beta desde 2000 e foi lançado oficialmente em fevereiro de 2002, juntamente com a plataforma .NET da Microsoft, à qual está ligado. O VB.NET só pode ser executado neste ambiente de execução, que está atualmente disponível apenas em máquinas com Windows NT, 2000 e XP.</p>
-<p>Com a plataforma .NET, surgiram três novas linguagens: C#, VB.NET e JScript.NET. O C# é, em grande parte, uma «cópia» do Java. O VB.NET e o JScript.NET são extensões do Visual Basic e do JScript para a plataforma .NET. Esta plataforma disponibiliza aos programas que nela são executados um conjunto muito vasto de classes, muito semelhantes às encontradas nas máquinas virtuais Java. Numa primeira aproximação, podemos dizer que a plataforma .NET é um ambiente de execução análogo ao de uma máquina virtual Java. No entanto, devem ser assinaladas duas diferenças importantes:</p>
+<p>O código PDF deste documento está disponível |<a href="https://1drv.ms/b/c/f53a919f43d27eb5/IQDBR8YeT7R7Q7lg8WJH2010Af4AhGZy79CKuBACVaRelTM?e=CgCoWR">AQUI</a>|.</p>
+<p>O VB.NET é uma linguagem recente. Esteve disponível em versões beta desde o ano 2000, antes de ser lançado oficialmente em fevereiro de 2002, em simultâneo com a plataforma .NET da Microsoft, à qual está associado. O VB.NET só pode funcionar com este ambiente de execução, ambiente que, de momento, só está disponível em máquinas Windows NT, 2000 e XP.</p>
+<p>Com a plataforma .NET, surgiram três novas linguagens: C#, VB.VET e JSCRIPT.NET. O C# é, em grande parte, uma «cópia» do Java. O VB.NET e o JSCRIPT.NET são extensões do Visual Basic e do JScript para a plataforma .NET. Esta plataforma disponibiliza aos programas que nela se executam um conjunto muito vasto de classes, muito semelhantes às que se encontram nas máquinas virtuais Java. Numa primeira aproximação, pode dizer-se que a plataforma .NET é um ambiente de execução análogo ao de uma máquina virtual Java. No entanto, é possível destacar duas diferenças importantes:</p>
 <ul>
-<li>A plataforma .NET funciona apenas em máquinas Windows, enquanto o Java funciona em vários sistemas operativos (Windows, Unix, Macintosh).</li>
-<li>A plataforma .NET permite a execução de programas escritos em diferentes linguagens. Tudo o que é necessário é que o compilador seja capaz de gerar código IL (Intermediate Language), que é executado pela máquina virtual .NET. Todas as classes .NET estão disponíveis para linguagens compatíveis com .NET, o que tende a esbater as diferenças entre linguagens na medida em que os programas fazem uso extensivo dessas classes. A escolha de uma linguagem .NET é mais uma questão de preferência do que de desempenho.</li>
+<li>a plataforma .NET só é executada em máquinas Windows, enquanto o Java é executado em diferentes sistemas operativos (Windows, Unix, Macintosh).</li>
+<li>a plataforma .NET permite a execução de programas escritos em diferentes linguagens. Basta que o compilador desses programas seja capaz de produzir código IL (Intermediate Language), código executado pela máquina virtual .NET. Todas as classes de .NET estão disponíveis para as linguagens compatíveis com .NET, o que tende a atenuar as diferenças entre as linguagens, na medida em que os programas utilizam amplamente essas classes. A escolha de uma linguagem .NET torna-se mais uma questão de preferência do que de desempenho.</li>
 </ul>
-<p>Tal como o Java não pode ser ignorado, o mesmo se aplica à plataforma .NET, devido tanto ao vasto número de máquinas Windows em uso como aos esforços da Microsoft para a promover e estabelecer. O C# parece ser uma boa escolha para começar a trabalhar com .NET, particularmente para programadores Java, dada a estreita relação entre as duas linguagens. Posteriormente, é possível mudar facilmente do C# para o VB.NET ou outra linguagem .NET. A sintaxe mudará, mas as classes .NET permanecerão as mesmas. Ao contrário do que parece, a transição do VB para o VB.NET é difícil. O VB não é uma linguagem orientada a objetos, enquanto o VB.NET é inteiramente assim. Os programadores de VB serão, portanto, confrontados com conceitos com os quais não estão familiarizados. Parece mais fácil lidar com isso deixando de lado o que se sabe sobre o VB. Por isso, faremos apenas algumas referências ao VB a seguir.</p>
-<p>Este documento não é um curso abrangente. Destina-se a pessoas que já conhecem programação e querem aprender VB.NET. Segue a estrutura do documento «Introdução à Linguagem C#», do mesmo autor, para facilitar a comparação entre as duas linguagens. Na verdade, utilizei aqui tradutores automáticos de C# para VB.NET. Embora não sejam totalmente perfeitos, estes tradutores realizam, no entanto, 80 a 100% do trabalho, dependendo do caso. Assim, ao ler o código do programa VB.NET que se segue, tenha em mente que este foi inicialmente gerado por uma máquina e depois revisto por mim, conforme necessário. Irá, portanto, deparar-se com «expressões» de programação que talvez não tenha utilizado.</p>
-<p>Os seguintes livros foram-me úteis:</p>
+<p>Da mesma forma que o Java não pode ser ignorado, a plataforma .NET também não pode, tanto devido ao vasto parque de máquinas Windows instaladas como ao esforço envidado pela Microsoft para a promover e impor. Parece que o C# é uma boa escolha para dar os primeiros passos com o .NET, especialmente para programadores Java, dado que estas duas linguagens são muito semelhantes. Posteriormente, será possível passar facilmente do C# para o VB.NET ou para outra linguagem .NET. A sintaxe irá mudar, mas as classes .NET permanecerão as mesmas. Ao contrário do que parece, a transição de VB para VB.NET é difícil. O VB não é uma linguagem orientada para objetos, ao passo que o VB.NET o é por completo. O programador de VB irá, portanto, deparar-se com conceitos que não domina. Parece mais simples lidar com esses conceitos esquecendo o que se sabe sobre o VB. Por isso, faremos poucas referências ao VB daqui em diante.</p>
+<p>Este documento não é um curso exaustivo. Destina-se a pessoas que já têm conhecimentos de programação e que pretendem descobrir o VB.NET. Segue a estrutura do documento «<a href="https://stahe.github.io/pt-csharp-mai-2008/"><u><span style="color: #0000ff"><u>Aprender C# versão 3.0 com o .NET Framework 3.5 (200</u></span></u><u><span style="color: #0000ff"><u>2</u></span></u><u><span style="color: #0000ff"><u>)</u></span></u></a>», do mesmo autor, para facilitar a comparação entre as duas linguagens. Na verdade, utilizei aqui tradutores automáticos de C# para VB.NET. Embora não sejam totalmente perfeitos, estes tradutores realizam, no entanto, entre 80% e 100% do trabalho, dependendo do caso. Por isso, ao ler o código dos programas VB.NET que se seguem, é importante ter em conta que este foi inicialmente gerado por uma máquina e, posteriormente, revisto por mim, sempre que necessário. Assim, é possível encontrar «expressões» de programação que talvez não tivéssemos utilizado por nossa iniciativa.</p>
+<p>Os seguintes livros ajudaram-me:</p>
 <ul>
-<li>Programação Profissional em C#, Wrox Publishing</li>
-<li>C# and .NET, Gérard Leblanc, Eyrolles</li>
+<li>Professional C# programming, Edições Wrox</li>
+<li>C# e .NET, Gérard Leblanc, Edições Eyrolles</li>
 </ul>
-<p>Estes são dois livros excelentes que recomendo a leitura. A tradução dos programas em C# para VB.NET foi obtida utilizando um tradutor disponível no URL (março de 2004) <em>http://authors.aspalliance.com/aldotnet/examples/translate.aspx</em>. Todo o resto foi obtido utilizando a documentação do Visual Studio.NET.</p>
-<p>Serge Tahé, março de 2004</p>
+<p>São duas obras excelentes cuja leitura recomendo. A tradução dos programas C# para VB.NET foi obtida através de um tradutor disponível no URL (março de 2004) <em>http://authors.aspalliance.com/aldotnet/examples/translate.aspx</em>. Todo o resto foi obtido com a documentação do Visual studio.NET.</p>
+<p><strong>Serge Tahé</strong>, março de 2004</p>
 
 
 
